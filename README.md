@@ -349,6 +349,8 @@ Proof gate: `python3 proof/prcheck.py proof/examples/gate.json` exits 1 on stale
 
 Every field in a receipt JSON file is explained in the [receipt JSON field glossary](docs/receipt-fields.md).
 
+How v0 transactions resolve accounts through address lookup tables is explained in the [v0 lookup explainer](docs/v0-lookups.md).
+
 
 ## Contributors
 
